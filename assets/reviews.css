@@ -1,0 +1,148 @@
+.review-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+  gap: 2rem clamp(2rem, 5vw, 5rem);
+  align-items: center;
+}
+
+.review-intro h2 {
+  max-width: 13ch;
+}
+
+.review-slider {
+  min-width: 0;
+  padding: clamp(1.15rem, 3.5vw, 2.75rem);
+  border: 1px solid #cddcd0;
+  border-radius: 12px;
+  background: var(--panel);
+  box-shadow: 0 14px 30px rgba(49, 74, 55, 0.07);
+}
+
+.review-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+}
+
+.review-slider.is-ready .review-track {
+  scrollbar-width: none;
+}
+
+.review-slider.is-ready .review-track::-webkit-scrollbar {
+  display: none;
+}
+
+.review-card {
+  display: flex;
+  flex: 0 0 100%;
+  min-width: 0;
+  flex-direction: column;
+  scroll-snap-align: start;
+}
+
+.review-meta, .review-credit, .review-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+}
+
+.review-meta h3 {
+  margin: 0;
+  color: var(--green-deep);
+  font-size: 1rem;
+}
+
+.review-stars {
+  color: #966500;
+  font-size: 1.15rem;
+  letter-spacing: 0.08em;
+}
+
+.review-card blockquote {
+  flex: 1;
+  margin: 1.2rem 0 1.5rem;
+  font-size: clamp(1.25rem, 2.1vw, 1.7rem);
+  line-height: 1.45;
+}
+
+.review-credit a {
+  padding: 0.3rem 0;
+  color: var(--green-deep);
+  font-size: 0.94rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.review-controls {
+  justify-content: flex-end;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.review-controls[hidden] {
+  display: none;
+}
+
+.review-controls button {
+  min-height: 44px;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid #afc1b2;
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--green-deep);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.review-controls button:hover {
+  background: var(--green-soft);
+}
+
+.review-slider :focus-visible {
+  outline: 2px solid var(--green-deep);
+  outline-offset: -2px;
+}
+
+.review-count, .review-business-info {
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.review-count {
+  font-variant-numeric: tabular-nums;
+}
+
+.review-business-info {
+  grid-column: 1 / -1;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.review-business-info span {
+  margin: 0 0.3em;
+}
+
+@media (max-width: 760px) {
+  .review-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  .review-intro h2 {
+    max-width: none;
+  }
+
+  .review-intro .proof-cta {
+    margin-top: 0.8rem;
+  }
+
+  .review-controls {
+    justify-content: space-between;
+    column-gap: 0.4rem;
+  }
+}
