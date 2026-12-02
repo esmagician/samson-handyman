@@ -11,7 +11,7 @@ Business details confirmed by Edvardas on 8 October 2026:
 - Small handyman and painting/decorating jobs start at £60 for up to one hour, including materials and travel within the listed service area. No VAT is added because the business is not VAT registered.
 - Plumbing and larger jobs are quoted for their scope. Existing agency packages retain their separate prices and material terms.
 - Public liability insurance is up to £2 million.
-- High Wycombe visits are by arrangement; any travel cost there is agreed before booking.
+- Wallingford, Newbury, Thatcham, Sandhurst and High Wycombe visits are by arrangement. Confirm the postcode, scope and any travel cost before booking.
 
 Forms use FormSubmit and the existing business email. `assets/enquiry.js` provides the shared phone-or-email requirement, email reply handling and consent-based enquiry source fields. Keep a required phone field and optional email in the HTML as the no-JavaScript fallback. The shared script allows either contact method when JavaScript is available.
 
