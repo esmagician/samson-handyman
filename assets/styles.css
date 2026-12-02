@@ -216,6 +216,10 @@ p {
   padding: clamp(3rem, 7vw, 5.8rem) clamp(1rem, 4vw, 2rem);
 }
 
+.section[id] {
+  scroll-margin-top: 5rem;
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

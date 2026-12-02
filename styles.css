@@ -252,6 +252,47 @@ img {
   margin-top: 28px;
 }
 
+.service-quote-row {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 1.5rem 2rem;
+  margin-top: 1.75rem;
+  align-items: center;
+}
+
+.service-quote-row .hero-actions {
+  margin: 0;
+  align-items: center;
+}
+
+.service-quote-review {
+  margin: 0;
+  padding-left: 1rem;
+  border-left: 3px solid var(--yellow);
+}
+
+.service-quote-review blockquote {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.service-quote-review figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.94rem;
+  color: #e4e6df;
+}
+
+.service-quote-review a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 720px) {
+  .service-quote-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 .hero .hero-actions {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

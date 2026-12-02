@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
       '<a href="/letting-agent-property-maintenance/">Landlords &amp; agents</a>',
       '<a href="/#proof">Reviews</a>',
       '<a href="/areas/">Areas</a>',
-      '<a href="/contact/">Contact</a>'
+      document.getElementById('contact') ? '<a href="#contact">Contact</a>' : '<a href="/contact/">Contact</a>'
     ].join('');
 
     if (!header.querySelector('.header-call')) {
@@ -69,7 +69,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const mobileActions = document.createElement('nav');
   mobileActions.className = 'mobile-actions is-visible';
   mobileActions.setAttribute('aria-label', 'Quick contact');
-  mobileActions.innerHTML = '<a href="tel:+447912758192">Call Samson</a><a href="https://wa.me/447912758192">WhatsApp</a>';
+  mobileActions.innerHTML = '<a href="tel:+447912758192">Call Samson</a><a href="https://wa.me/447912758192?text=Hi%20Edvardas%2C%20could%20you%20quote%20for%20a%20handyman%20job%3F%20My%20postcode%20is%20__%20and%20I%20need%20help%20with%20__.">WhatsApp</a>';
+  const pageQuote = document.querySelector('main a[href^="https://wa.me/447912758192?text="]');
+  if (pageQuote) mobileActions.lastElementChild.href = pageQuote.href;
   document.body.appendChild(mobileActions);
 
 });
